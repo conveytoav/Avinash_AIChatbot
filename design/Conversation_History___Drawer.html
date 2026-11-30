@@ -1,0 +1,263 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conversation History — Drawer</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e426f660ab9b9a56===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#4F46E5',
+        'on-primary': '#FFFFFF',
+        'primary-tint': '#EEF2FF',
+        'on-primary-tint': '#3730A3',
+        'surface': '#FFFFFF',
+        'on-surface': '#0F172A',
+        'surface-container': '#F4F6F8',
+        'on-surface-container': '#0F172A',
+        'surface-container-high': '#E8ECF0',
+        'on-surface-variant': '#475569',
+        'outline': '#64748B',
+        'outline-variant': '#E2E8F0',
+        'resolved': '#10B981',
+        'on-resolved': '#002113',
+        'resolved-container': '#ECFDF5',
+        'on-resolved-container': '#065F46',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-sm': ['16px', { lineHeight: '22px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-sm': ['15px', { lineHeight: '20px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface-container-high text-on-surface antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto flex flex-row">
+
+    <!-- Slide-over Drawer Panel -->
+    <div class="flex-1 bg-surface border-r border-outline-variant flex flex-col justify-between">
+
+      <!-- Drawer Header -->
+      <header class="px-page-margin pt-gutter-lg pb-gutter-md border-b border-outline-variant flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h1 class="font-headline text-headline-md text-on-surface" data-design-text-token="headline-md">
+            History
+          </h1>
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close conversation history" class="inline-flex items-center justify-center w-9 h-9 rounded-full text-on-surface-variant transition-colors duration-state-change ease-state-change hover:bg-surface-container hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary shrink-0">
+            <span class="material-symbols-outlined text-[20px]">close</span>
+          </button>
+        </div>
+
+        <!-- Search Input -->
+        <div data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="w-full flex items-center gap-gutter-xs rounded-lg bg-surface border border-outline-variant px-gutter-md py-gutter-xs focus-within:border-primary transition-colors duration-state-change ease-state-change">
+          <span class="material-symbols-outlined text-[18px] text-outline shrink-0" aria-hidden="true">search</span>
+          <input id="history-search" type="search" placeholder="Search orders, topics, or IDs..." aria-label="Search conversation history" class="w-full border-0 bg-transparent p-0 font-body text-body-md text-on-surface placeholder:text-outline focus:ring-0">
+        </div>
+
+        <!-- Filter Chips -->
+        <div class="flex items-center gap-gutter-xs" role="group" aria-label="Filter conversations">
+          <!-- COMPONENT: chip-filter-selected -->
+          <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" data-filter="all" aria-pressed="true" type="button" class="history-filter inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-primary-tint border border-primary text-on-primary-tint font-body text-body-sm transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span data-design-text-token="body-sm">All (4)</span>
+          </button>
+
+          <!-- COMPONENT: chip-filter -->
+          <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-filter="resolved" aria-pressed="false" type="button" class="history-filter inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface border border-outline-variant text-on-surface font-body text-body-sm transition-colors duration-state-change ease-state-change hover:bg-surface-container hover:border-outline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span data-design-text-token="body-sm">Resolved</span>
+          </button>
+
+          <!-- COMPONENT: chip-filter -->
+          <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-filter="active" aria-pressed="false" type="button" class="history-filter inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface border border-outline-variant text-on-surface font-body text-body-sm transition-colors duration-state-change ease-state-change hover:bg-surface-container hover:border-outline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+            <span data-design-text-token="body-sm">Active</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Thread List -->
+      <main id="thread-list" class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-sm">
+
+        <!-- Active Thread -->
+        <button type="button" data-status="active" class="thread-item w-full text-left rounded-lg bg-primary-tint border border-primary p-gutter-md flex flex-col gap-gutter-xs transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-title text-title-sm text-on-primary-tint tabular-nums" data-design-text-token="title-sm">
+              Where is my order #8492?
+            </span>
+            <span class="px-gutter-sm py-0.5 rounded-full bg-surface text-on-primary-tint font-label text-label-sm shrink-0" data-design-text-token="label-sm">
+              Active
+            </span>
+          </div>
+          <span class="font-body text-body-sm text-on-primary-tint tabular-nums" data-design-text-token="body-sm">
+            Arriving tomorrow by 6:00 PM · Just now
+          </span>
+        </button>
+
+        <!-- Resolved Thread 1 -->
+        <button type="button" data-status="resolved" class="thread-item w-full text-left rounded-lg bg-surface-container border border-outline-variant p-gutter-md flex flex-col gap-gutter-xs transition-colors duration-state-change ease-state-change hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-title text-title-sm text-on-surface tabular-nums" data-design-text-token="title-sm">
+              Instant refund for #8104
+            </span>
+            <span class="inline-flex items-center gap-1 px-gutter-sm py-0.5 rounded-full bg-resolved-container text-on-resolved-container font-mono text-label-sm tabular-nums shrink-0" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-[12px] text-resolved" aria-hidden="true">check</span>
+              12s
+            </span>
+          </div>
+          <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">
+            $64.00 refunded to Visa •••• 4821 · Nov 24
+          </span>
+        </button>
+
+        <!-- Resolved Thread 2 -->
+        <button type="button" data-status="resolved" class="thread-item w-full text-left rounded-lg bg-surface-container border border-outline-variant p-gutter-md flex flex-col gap-gutter-xs transition-colors duration-state-change ease-state-change hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-title text-title-sm text-on-surface tabular-nums" data-design-text-token="title-sm">
+              Invoice download for #7920
+            </span>
+            <span class="inline-flex items-center gap-1 px-gutter-sm py-0.5 rounded-full bg-resolved-container text-on-resolved-container font-mono text-label-sm tabular-nums shrink-0" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-[12px] text-resolved" aria-hidden="true">check</span>
+              8s
+            </span>
+          </div>
+          <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">
+            PDF receipt emailed · Nov 18
+          </span>
+        </button>
+
+        <!-- Resolved Thread 3 -->
+        <button type="button" data-status="resolved" class="thread-item w-full text-left rounded-lg bg-surface-container border border-outline-variant p-gutter-md flex flex-col gap-gutter-xs transition-colors duration-state-change ease-state-change hover:bg-surface-container-high focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+          <div class="flex items-center justify-between gap-gutter-sm">
+            <span class="font-title text-title-sm text-on-surface tabular-nums" data-design-text-token="title-sm">
+              Password reset &amp; 2FA recovery
+            </span>
+            <span class="inline-flex items-center gap-1 px-gutter-sm py-0.5 rounded-full bg-resolved-container text-on-resolved-container font-mono text-label-sm tabular-nums shrink-0" data-design-text-token="label-sm">
+              <span class="material-symbols-outlined text-[12px] text-resolved" aria-hidden="true">check</span>
+              19s
+            </span>
+          </div>
+          <span class="font-body text-body-sm text-on-surface-variant tabular-nums" data-design-text-token="body-sm">
+            Verified via SMS · Nov 09
+          </span>
+        </button>
+
+      </main>
+
+      <!-- Sticky Bottom Footer -->
+      <footer class="sticky bottom-0 z-20 bg-surface border-t border-outline-variant px-page-margin py-gutter-lg">
+        <!-- COMPONENT: button-primary -->
+        <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-primary text-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change hover:opacity-90 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+          <span data-design-text-token="label-md">Start New Conversation</span>
+        </button>
+      </footer>
+
+    </div>
+
+    <!-- Subtle Backdrop Edge -->
+    <div class="w-10 shrink-0" aria-hidden="true"></div>
+  </div>
+
+  <script>
+    (function () {
+      var search = document.getElementById('history-search');
+      var filters = document.querySelectorAll('.history-filter');
+      var items = document.querySelectorAll('.thread-item');
+      var currentFilter = 'all';
+
+      var activeClasses = ['bg-primary-tint', 'border-primary', 'text-on-primary-tint'];
+      var inactiveClasses = ['bg-surface', 'border-outline-variant', 'text-on-surface', 'hover:bg-surface-container', 'hover:border-outline'];
+
+      function applyFilters() {
+        var q = search ? search.value.trim().toLowerCase() : '';
+        items.forEach(function (item) {
+          var status = item.getAttribute('data-status');
+          var text = item.textContent.toLowerCase();
+          var matchesFilter = currentFilter === 'all' || status === currentFilter;
+          var matchesSearch = !q || text.indexOf(q) !== -1;
+          if (matchesFilter && matchesSearch) {
+            item.classList.remove('hidden');
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+      }
+
+      filters.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          currentFilter = btn.getAttribute('data-filter');
+          filters.forEach(function (f) {
+            f.setAttribute('aria-pressed', 'false');
+            activeClasses.forEach(function (cls) { f.classList.remove(cls); });
+            inactiveClasses.forEach(function (cls) { f.classList.add(cls); });
+          });
+          btn.setAttribute('aria-pressed', 'true');
+          inactiveClasses.forEach(function (cls) { btn.classList.remove(cls); });
+          activeClasses.forEach(function (cls) { btn.classList.add(cls); });
+          applyFilters();
+        });
+      });
+
+      if (search) {
+        search.addEventListener('input', applyFilters);
+      }
+    })();
+  </script>
+
+
+</body></html>

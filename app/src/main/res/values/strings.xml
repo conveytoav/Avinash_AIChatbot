@@ -1,0 +1,122 @@
+<resources>
+    <string name="app_name">Instant Support</string>
+
+    <!-- Instant Assistant Screen -->
+    <string name="assistant_title">Instant Assistant</string>
+    <string name="assistant_avg_resolve">Avg. resolve: 15 sec</string>
+    <string name="cd_conversation_history">Conversation history</string>
+    <string name="human_agent_label">Human Agent</string>
+    <string name="intent_track_order">Track Order</string>
+    <string name="intent_instant_refund">Instant Refund</string>
+    <string name="intent_billing_issue">Billing Issue</string>
+    <string name="intent_reset_password">Reset Password</string>
+    <string name="step_ordered">Ordered</string>
+    <string name="step_shipped">Shipped</string>
+    <string name="step_out_for_delivery">Out for Delivery</string>
+    <string name="step_delivered">Delivered</string>
+    <string name="step_delayed">Delayed</string>
+    <string name="order_est_delivery_label">Estimated Delivery</string>
+    <string name="live_voice_connecting">Connecting to Live Voice…</string>
+    <string name="live_voice_active_title">Live Voice Active</string>
+    <string name="live_voice_active_sub">Speak naturally · Real-time gemini-3.8-live</string>
+    <string name="live_voice_end">End</string>
+    <string name="live_voice_retry">Retry</string>
+    <string name="action_reschedule">Reschedule</string>
+    <string name="action_download_invoice">Download Invoice</string>
+    <string name="action_invoice_saved">Invoice Saved</string>
+    <string name="feedback_question">Did this solve your issue?</string>
+    <string name="feedback_yes_resolved">Yes, Resolved</string>
+    <string name="feedback_escalate">Escalate with Summary</string>
+    <string name="suggestion_cancel_order">Cancel order</string>
+    <string name="suggestion_contact_courier">Contact courier</string>
+    <string name="composer_placeholder">Type issue, order ID, or tap mic…</string>
+    <string name="cd_voice_input">Voice input</string>
+    <string name="cd_attach_file">Attach image</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_remove_attachment">Remove attached image</string>
+    <string name="ai_analyzing">Analyzing with Instant AI…</string>
+    <string name="ai_streaming_label">Instant Assistant</string>
+
+    <!-- Account Orders Overview -->
+    <string name="orders_overview_title">All Orders</string>
+    <string name="orders_count_format">%1$d orders</string>
+    <string name="orders_overview_banner_title">Account Orders (%1$d)</string>
+    <string name="orders_overview_banner_action">View all</string>
+    <string name="orders_filter_all">All</string>
+    <string name="orders_filter_in_transit">In Transit</string>
+    <string name="orders_filter_delivered">Delivered</string>
+    <string name="orders_filter_delayed">Delayed</string>
+    <string name="orders_empty_title">No orders match this status</string>
+    <string name="orders_empty_subtitle">Choose another filter to inspect all account shipments.</string>
+    <string name="cd_open_orders_overview">Open all account orders</string>
+
+    <!-- Conversation History Drawer -->
+    <string name="history_title">History</string>
+    <string name="cd_close_history">Close conversation history</string>
+    <string name="history_search_placeholder">Search orders, topics, or IDs…</string>
+    <string name="filter_all_format">All (%1$d)</string>
+    <string name="filter_resolved">Resolved</string>
+    <string name="filter_active">Active</string>
+    <string name="badge_active">Active</string>
+    <string name="action_view_all_orders">View All Account Orders</string>
+    <string name="action_start_new_conversation">Start New Conversation</string>
+    <string name="history_empty_title">No matching conversations</string>
+    <string name="history_empty_subtitle">Try another keyword or clear your filter.</string>
+
+    <!-- Human Agent Escalation Sheet -->
+    <string name="escalation_title">Connect to Human Agent</string>
+    <string name="escalation_wait">Est. wait: ~45 sec</string>
+    <string name="escalation_online">3 specialists online</string>
+    <string name="cd_close_escalation">Close escalation summary</string>
+    <string name="escalation_context_heading">Auto-Attached Context</string>
+    <string name="escalation_zero_reexplaining">Zero re-explaining</string>
+    <string name="label_order">Order</string>
+    <string name="label_status">Status</string>
+    <string name="label_verified">Verified</string>
+    <string name="escalation_reason_heading">What do you need help with?</string>
+    <string name="escalation_note_label">Add a quick note (optional)</string>
+    <string name="escalation_note_placeholder">e.g. Gate code is 4419, please call on arrival</string>
+    <string name="escalation_connected_title">Connected to Maya R. · Senior Specialist</string>
+    <string name="escalation_connected_subtitle_format">Your Order %1$s summary has been shared.</string>
+    <string name="action_start_live_chat">Start Live Chat (~45s)</string>
+    <string name="action_back_to_assistant">Back to Instant Assistant</string>
+
+    <!-- Instant Refund Screen -->
+    <string name="refund_title">Instant Refund</string>
+    <string name="refund_auto_approved">Auto-approved</string>
+    <string name="cd_back_to_assistant">Back to Instant Assistant</string>
+    <string name="refund_user_prompt">I need a refund for order #8492</string>
+    <string name="refund_verified_pill">Eligible for Instant Refund in 0.3s</string>
+    <string name="refund_card_headline">$148.00 ready to refund to Visa •••• 4821</string>
+    <string name="refund_card_subtitle">No return shipping required for this order.</string>
+    <string name="refund_original_title">Original Card (Visa •••• 4821)</string>
+    <string name="refund_original_sub">1–3 business days</string>
+    <string name="refund_original_amount">$148.00</string>
+    <string name="refund_credit_title">Instant Store Credit (+5% bonus)</string>
+    <string name="refund_credit_sub">Available immediately</string>
+    <string name="refund_credit_amount">$155.40</string>
+    <string name="refund_reason_label">Reason</string>
+    <string name="refund_cta_original">Issue $148.00 Refund</string>
+    <string name="refund_cta_credit">Issue $155.40 Credit</string>
+    <string name="refund_exchange_instead">Exchange Instead</string>
+    <string name="refund_issued_title">Refund Issued · Confirmation #RF-9041</string>
+    <string name="refund_issued_subtitle">Receipt sent to your email.</string>
+    <string name="refund_exchange_title">Exchange Requested · Order #EX-8492</string>
+    <string name="refund_exchange_subtitle">Prepaid express replacement dispatched.</string>
+
+    <!-- Reschedule Delivery Modal -->
+    <string name="reschedule_title">Reschedule Delivery</string>
+    <string name="reschedule_free_change">Free change</string>
+    <string name="reschedule_order_label">Order #8492 · Express</string>
+    <string name="reschedule_order_label_format">Order %1$s</string>
+    <string name="cd_close_reschedule">Close reschedule picker</string>
+    <string name="reschedule_select_date">Select Date</string>
+    <string name="reschedule_delivery_window">Delivery Window</string>
+    <string name="reschedule_dropoff_pref">Drop-off Preference</string>
+    <string name="window_available">Available</string>
+    <string name="window_selected">Selected</string>
+    <string name="reschedule_confirmed_title">Delivery updated for Order #8492</string>
+    <string name="reschedule_confirmed_title_format">Delivery updated for Order %1$s</string>
+    <string name="action_confirm_new_window">Confirm New Window</string>
+    <string name="action_keep_original">Keep Original (Tomorrow 6:00 PM)</string>
+</resources>

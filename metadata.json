@@ -1,0 +1,6 @@
+{
+  "name": "Instant Support",
+  "description": "Fast AI customer support assistant with instant order tracking, delivery rescheduling, instant refunds, conversation history, and one-tap human agent escalation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

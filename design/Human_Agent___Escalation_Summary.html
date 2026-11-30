@@ -1,0 +1,258 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Human Agent — Escalation Summary</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="e426f660ab9b9a56===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#4F46E5',
+        'on-primary': '#FFFFFF',
+        'primary-tint': '#EEF2FF',
+        'on-primary-tint': '#3730A3',
+        'surface': '#FFFFFF',
+        'on-surface': '#0F172A',
+        'surface-container': '#F4F6F8',
+        'on-surface-container': '#0F172A',
+        'surface-container-high': '#E8ECF0',
+        'on-surface-variant': '#475569',
+        'outline': '#64748B',
+        'outline-variant': '#E2E8F0',
+        'resolved': '#10B981',
+        'on-resolved': '#002113',
+        'resolved-container': '#ECFDF5',
+        'on-resolved-container': '#065F46',
+        'error': '#DC2626',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '20px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'headline': ['"Wix Madefor Display"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-sm': ['16px', { lineHeight: '22px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-sm': ['15px', { lineHeight: '20px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@500&amp;family=Wix+Madefor+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface-container-high text-on-surface antialiased">
+  <div class="min-h-screen w-full max-w-md mx-auto flex flex-col justify-end pt-gutter-xl">
+
+    <!-- Sheet Container -->
+    <div class="flex-1 bg-surface rounded-t-xl border-t border-x border-outline-variant flex flex-col justify-between">
+
+      <!-- Drag Handle + Sheet Header -->
+      <header class="px-page-margin pt-gutter-sm pb-gutter-md border-b border-outline-variant flex flex-col gap-gutter-md">
+        <div class="w-10 h-1 rounded-full bg-outline-variant mx-auto" aria-hidden="true"></div>
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs min-w-0">
+            <h1 class="font-headline text-headline-md text-on-surface text-balance" data-design-text-token="headline-md">
+              Connect to Human Agent
+            </h1>
+            <div class="flex items-center gap-gutter-xs">
+              <span class="inline-flex items-center gap-1 px-gutter-sm py-0.5 rounded-full bg-resolved-container text-on-resolved-container font-mono text-label-sm tabular-nums whitespace-nowrap" data-design-text-token="label-sm">
+                <span class="w-1.5 h-1.5 rounded-full bg-resolved shrink-0" aria-hidden="true"></span>
+                Est. wait: ~45 sec
+              </span>
+              <span class="font-body text-body-sm text-on-surface-variant whitespace-nowrap" data-design-text-token="body-sm">
+                3 specialists online
+              </span>
+            </div>
+          </div>
+
+          <!-- COMPONENT: button-icon -->
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Close escalation summary" class="inline-flex items-center justify-center w-9 h-9 rounded-full text-on-surface-variant transition-colors duration-state-change ease-state-change hover:bg-surface-container hover:text-on-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary shrink-0">
+            <span class="material-symbols-outlined text-[20px]">close</span>
+          </button>
+        </div>
+      </header>
+
+      <!-- Main Sheet Content -->
+      <main id="sheet-main" class="flex-1 px-page-margin py-gutter-lg flex flex-col gap-gutter-xl">
+
+        <!-- Auto-Generated AI Handoff Summary Card -->
+        <section aria-label="AI handoff summary" class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <h2 class="font-label text-label-md text-on-surface" data-design-text-token="label-md">
+              Auto-Attached Context
+            </h2>
+            <span class="inline-flex items-center gap-1 font-mono text-mono-sm text-on-resolved-container" data-design-text-token="mono-sm">
+              <span class="material-symbols-outlined text-[14px] text-resolved" aria-hidden="true">check_circle</span>
+              Zero re-explaining
+            </span>
+          </div>
+
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="w-full rounded-lg bg-surface-container border border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+            <dl class="flex flex-col gap-gutter-sm">
+              <div class="flex items-baseline justify-between gap-gutter-md pb-gutter-sm border-b border-outline-variant">
+                <dt class="font-body text-body-sm text-on-surface-variant shrink-0" data-design-text-token="body-sm">Order</dt>
+                <dd class="font-mono text-mono-sm text-on-surface tabular-nums text-right" data-design-text-token="mono-sm">#8492 · Express</dd>
+              </div>
+              <div class="flex items-baseline justify-between gap-gutter-md pb-gutter-sm border-b border-outline-variant">
+                <dt class="font-body text-body-sm text-on-surface-variant shrink-0" data-design-text-token="body-sm">Status</dt>
+                <dd class="font-body text-body-sm text-on-surface tabular-nums text-right" data-design-text-token="body-sm">Shipped · Arrives tomorrow 6:00 PM</dd>
+              </div>
+              <div class="flex items-baseline justify-between gap-gutter-md">
+                <dt class="font-body text-body-sm text-on-surface-variant shrink-0" data-design-text-token="body-sm">Verified</dt>
+                <dd class="font-mono text-mono-sm text-on-resolved-container tabular-nums text-right" data-design-text-token="mono-sm">Account &amp; Payment (0.4s)</dd>
+              </div>
+            </dl>
+          </article>
+        </section>
+
+        <!-- 1-Tap Escalation Reason Selector -->
+        <section aria-label="Reason for human support" class="flex flex-col gap-gutter-sm">
+          <h2 class="font-label text-label-md text-on-surface" data-design-text-token="label-md">
+            What do you need help with?
+          </h2>
+          <div id="reason-chips" class="flex flex-wrap gap-gutter-sm">
+            <!-- COMPONENT: chip-filter-selected -->
+            <button data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" data-reason="Delivery exception" aria-pressed="true" type="button" class="reason-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-primary-tint border border-primary text-on-primary-tint font-body text-body-sm transition-colors duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span data-design-text-token="body-sm">Delivery exception</span>
+            </button>
+
+            <!-- COMPONENT: chip-filter -->
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-reason="Change address" aria-pressed="false" type="button" class="reason-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface border border-outline-variant text-on-surface font-body text-body-sm transition-colors duration-state-change ease-state-change hover:bg-surface-container hover:border-outline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span data-design-text-token="body-sm">Change address</span>
+            </button>
+
+            <!-- COMPONENT: chip-filter -->
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-reason="Damaged item" aria-pressed="false" type="button" class="reason-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface border border-outline-variant text-on-surface font-body text-body-sm transition-colors duration-state-change ease-state-change hover:bg-surface-container hover:border-outline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span data-design-text-token="body-sm">Damaged item</span>
+            </button>
+
+            <!-- COMPONENT: chip-filter -->
+            <button data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" data-reason="Other" aria-pressed="false" type="button" class="reason-chip inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-surface border border-outline-variant text-on-surface font-body text-body-sm transition-colors duration-state-change ease-state-change hover:bg-surface-container hover:border-outline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <span data-design-text-token="body-sm">Other</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Optional Quick Note -->
+        <section aria-label="Optional note" class="flex flex-col gap-gutter-xs">
+          <label for="handoff-note" class="font-label text-label-md text-on-surface" data-design-text-token="label-md">
+            Add a quick note (optional)
+          </label>
+          <div data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="w-full rounded-lg bg-surface border border-outline-variant px-gutter-md py-gutter-sm focus-within:border-primary focus-within:ring-1 focus-within:ring-primary transition-colors duration-state-change ease-state-change">
+            <input id="handoff-note" type="text" placeholder="e.g. Gate code is 4419, please call on arrival" class="w-full border-0 bg-transparent p-0 font-body text-body-md text-on-surface placeholder:text-outline focus:ring-0">
+          </div>
+        </section>
+
+        <!-- Connected Confirmation Banner (Hidden until clicked) -->
+        <div id="connected-banner" class="hidden rounded-lg bg-resolved-container border border-resolved p-gutter-md flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[20px] text-resolved shrink-0" aria-hidden="true">support_agent</span>
+          <div class="flex flex-col">
+            <span class="font-label text-label-md text-on-resolved-container" data-design-text-token="label-md">
+              Connected to Maya R. · Senior Specialist
+            </span>
+            <span class="font-body text-body-sm text-on-resolved-container" data-design-text-token="body-sm">
+              Your Order #8492 summary has been shared.
+            </span>
+          </div>
+        </div>
+
+      </main>
+
+      <!-- Sticky Bottom Action Footer -->
+      <footer class="sticky bottom-0 z-20 bg-surface border-t border-outline-variant px-page-margin py-gutter-lg flex flex-col gap-gutter-sm">
+        <!-- COMPONENT: button-primary -->
+        <button id="btn-start-chat" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-primary text-on-primary font-label text-label-md transition-colors duration-state-change ease-state-change hover:opacity-90 active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+          <span data-design-text-token="label-md">Start Live Chat (~45s)</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+        </button>
+
+        <!-- COMPONENT: button-secondary -->
+        <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-md bg-surface border border-outline-variant text-on-surface font-label text-label-md transition-colors duration-state-change ease-state-change hover:bg-surface-container active:scale-[0.98] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2">
+          <span data-design-text-token="label-md">Back to Instant Assistant</span>
+        </button>
+      </footer>
+
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var chips = document.querySelectorAll('.reason-chip');
+      var activeClasses = ['bg-primary-tint', 'border-primary', 'text-on-primary-tint'];
+      var inactiveClasses = ['bg-surface', 'border-outline-variant', 'text-on-surface', 'hover:bg-surface-container', 'hover:border-outline'];
+
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          chips.forEach(function (c) {
+            c.setAttribute('aria-pressed', 'false');
+            activeClasses.forEach(function (cls) { c.classList.remove(cls); });
+            inactiveClasses.forEach(function (cls) { c.classList.add(cls); });
+          });
+          chip.setAttribute('aria-pressed', 'true');
+          inactiveClasses.forEach(function (cls) { chip.classList.remove(cls); });
+          activeClasses.forEach(function (cls) { chip.classList.add(cls); });
+        });
+      });
+
+      var startBtn = document.getElementById('btn-start-chat');
+      var banner = document.getElementById('connected-banner');
+      if (startBtn && banner) {
+        startBtn.addEventListener('click', function () {
+          banner.classList.remove('hidden');
+          startBtn.disabled = true;
+          startBtn.classList.add('opacity-60', 'cursor-not-allowed');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
